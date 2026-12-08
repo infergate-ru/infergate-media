@@ -9,9 +9,9 @@
     "name": "Infergate",
     "url": "https://infergate.ru"
   },
-  "homepage": "https://github.com/alvec7/infergate-media",
-  "documentation": "https://github.com/alvec7/infergate-media#readme",
-  "support": "https://github.com/alvec7/infergate-media/issues",
+  "homepage": "https://github.com/infergate-ru/infergate-media",
+  "documentation": "https://github.com/infergate-ru/infergate-media#readme",
+  "support": "https://github.com/infergate-ru/infergate-media/issues",
   "license": "MIT",
   "icon": "icon.png",
   "privacy_policies": [

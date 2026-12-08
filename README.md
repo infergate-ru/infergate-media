@@ -32,7 +32,7 @@
 
 Это самый простой способ, Node.js ставить не нужно.
 
-1. Скачайте файл `infergate-media-X.Y.Z.mcpb` из последнего [релиза](https://github.com/alvec7/infergate-media/releases/latest).
+1. Скачайте файл `infergate-media-X.Y.Z.mcpb` из последнего [релиза](https://github.com/infergate-ru/infergate-media/releases/latest).
 2. Откройте его двойным кликом или перетащите в Claude Desktop → Settings → Extensions.
 3. Нажмите Install, вставьте ключ в поле «API-ключ Infergate» и при желании выберите папку для результатов.
 
@@ -184,7 +184,7 @@ mcp_servers:
 | Видео не успело сгенерироваться | Это нормально: агент получит номер задачи и проверит её позже через `check_video`. Повторная проверка бесплатна |
 | Файл для расшифровки больше 25 МБ | Сожмите его в mp3 моно 32–64 кбит/с или разрежьте на части |
 
-Не нашли решение — напишите в [Issues](https://github.com/alvec7/infergate-media/issues).
+Не нашли решение — напишите в [Issues](https://github.com/infergate-ru/infergate-media/issues).
 
 ## Для разработчиков
 
